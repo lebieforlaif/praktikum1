@@ -1,0 +1,10 @@
+76M	/home/salsa
+59M	/home/salsa/snap/firefox/common
+59M	/home/salsa/snap/firefox
+59M	/home/salsa/snap
+38M	/home/salsa/snap/firefox/common/.cache
+37M	/home/salsa/snap/firefox/common/.cache/mozilla/firefox/v3ha7xzk.default
+37M	/home/salsa/snap/firefox/common/.cache/mozilla/firefox
+37M	/home/salsa/snap/firefox/common/.cache/mozilla
+21M	/home/salsa/snap/firefox/common/.mozilla/firefox/v3ha7xzk.default
+21M	/home/salsa/snap/firefox/common/.mozilla/firefox
